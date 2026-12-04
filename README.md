@@ -1,4 +1,7 @@
-## Hi there 👋
+## 💾 Journey started in the 1990s...
+
+...when my Dad assembled a **🌈 ZX Spectrum with 48KB RAM**. 
+He didn't connect a cassette recorder 📼, so my brother and I were just playing *in* **BASIC**
 
 <!--
 **alexicum/alexicum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
