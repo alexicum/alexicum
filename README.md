@@ -11,13 +11,16 @@ No tape drive, no save button — just raw RAM and stubbornness.
 
 ### ⚡ Selected Open-Source Work
 
-| Ecosystem                      | PRs & Issues                                                                          | Focus                                                                            |
-| :----------------------------- | :------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------- |
-| `nodejs/nodejs.org`            | [PRs by `@alexicum`](https://github.com/nodejs/nodejs.org/pulls?q=author%3Aalexicum)  | TS solution configs (`−39.1%` warm `tsc`), scoped ESLint, Turborepo cache tuning |
-| `microsoft/TypeScript`         | [`#64034`](https://github.com/microsoft/TypeScript/issues/64034)                      | TypeScript module resolution & compiler behavior                                 |
-| `cloudflare/workers-sdk`       | [`#17029`](https://github.com/cloudflare/workers-sdk/issues/17029)                    | Conditional `exports` matrix (`types` / `browser`) & `VOUCHED` contributor       |
-| `microsoft/TypeScript-Website` | [`#3735`](https://github.com/microsoft/TypeScript-Website/issues/3735)                | 6-year-old `esModuleInterop` hover/emit blind spot (fixed via `#6907` & `#3736`) |
-| `vitejs/vite-ts-monorepo-rfc`  | [Discussion](https://github.com/vitejs/vite-ts-monorepo-rfc)                          | Monorepo TS solution-style references & `source` condition architecture          |
+| Ecosystem                      | PRs & Issues                                                                                                                                                                          | Focus                                                                            |
+| :----------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------- |
+| `nodejs/nodejs.org`            | [PRs by `@alexicum`](https://github.com/nodejs/nodejs.org/pulls?q=author%3Aalexicum) ![open](https://img.shields.io/badge/PRs-open-2ea44f?style=flat-square)                            | TS solution configs (`−39.1%` warm `tsc`), scoped ESLint, Turborepo cache tuning |
+| `vercel/turborepo`             | [`#15354`](https://github.com/vercel/turborepo/pull/15354) ![open](https://img.shields.io/badge/PR-open-2ea44f?style=flat-square)                                                      | Intra-package TS solution-style config docs (`typescript.mdx`)                   |
+| `microsoft/TypeScript`         | [`#64034`](https://github.com/microsoft/TypeScript/issues/64034) ![open](https://img.shields.io/badge/issue-open-2ea44f?style=flat-square)                                            | TypeScript module resolution & compiler behavior                                 |
+| `microsoft/TypeScript`         | [`#64029`](https://github.com/microsoft/TypeScript/issues/64029) ![closed](https://img.shields.io/badge/issue-closed-8250df?style=flat-square)                                          | Folder-prefix false positive in re-export diagnostics (closed via `#64107`)      |
+| `microsoft/TypeScript-Website` | [`#3735`](https://github.com/microsoft/TypeScript-Website/issues/3735) ![fixed](https://img.shields.io/badge/issue-fixed-8250df?style=flat-square)                                      | 6-year-old `esModuleInterop` hover/emit blind spot (fixed via `#6907` & `#3736`) |
+| `cloudflare/workers-sdk`       | [`#17029`](https://github.com/cloudflare/workers-sdk/issues/17029) ![open](https://img.shields.io/badge/issue-open-2ea44f?style=flat-square)                                         | Conditional `exports` matrix (`types` / `browser`) & `VOUCHED` contributor       |
+| `vitejs/vite-ts-monorepo-rfc`  | [Discussion](https://github.com/vitejs/vite-ts-monorepo-rfc) ![rfc](https://img.shields.io/badge/RFC-open-6e7781?style=flat-square)                                                      | Monorepo TS solution-style references & `source` condition architecture          |
+
 
 ---
 
