@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 52" width="640" height="52">
+  <defs>
+    <linearGradient id="amberLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8d04a" />
+      <stop offset="65%" stop-color="#f08a24" />
+      <stop offset="100%" stop-color="#e86a17" />
+    </linearGradient>
+  </defs>
+  <path d="M16,14 L26,24 L16,34 L6,24 Z" fill="#2a1d0b" stroke="#f0a020" stroke-width="1.5" />
+  <circle cx="16" cy="24" r="2.5" fill="#f8d04a" />
+  <text x="38" y="31" font-family="&#39;Palatino Linotype&#39;, &#39;Book Antiqua&#39;, Georgia, serif" font-size="25" font-style="italic" font-weight="600" fill="#e6edf3">Still stubborn, now in Open Source</text>
+  <path d="M38,41 Q210,39 390,41 T520,40" fill="none" stroke="url(#amberLine)" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M514,36 L523,40 L514,44" fill="none" stroke="#e86a17" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

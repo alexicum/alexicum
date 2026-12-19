@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 52" width="640" height="52">
+  <defs>
+    <linearGradient id="amberLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8d04a" />
+      <stop offset="55%" stop-color="#f08a24" />
+      <stop offset="100%" stop-color="#d9531e" stop-opacity="0.15" />
+    </linearGradient>
+  </defs>
+  <polygon points="4,35 10,13 15,13 9,35" fill="#e53935" />
+  <polygon points="10,35 16,13 21,13 15,35" fill="#fdd835" />
+  <polygon points="16,35 22,13 27,13 21,35" fill="#43a047" />
+  <polygon points="22,35 28,13 33,13 27,35" fill="#1e88e5" />
+  <text x="44" y="31" font-family="&#39;Palatino Linotype&#39;, &#39;Book Antiqua&#39;, Georgia, serif" font-size="25" font-style="italic" font-weight="600" fill="#e6edf3">Journey started in the 1990s...</text>
+  <path d="M44,41 Q195,38 355,41 T515,39" fill="none" stroke="url(#amberLine)" stroke-width="2" stroke-linecap="round" />
+</svg>
