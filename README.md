@@ -26,7 +26,7 @@ If you spent years thinking you were the problem while configuring `tsconfig`, t
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="campaigns/01-tsconfig-siege/map-dark.svg" />
-  <img src="campaigns/01-tsconfig-siege/map-light.svg" alt="Campaign map: nodejs/nodejs.org #9394 siege, reserves shifted to TypeScript, workers-sdk, turborepo, TypeScript-Website, approaching vite-ts-monorepo-rfc fortress" width="100%" />
+  <img src="campaigns/01-tsconfig-siege/map-light.svg" alt="Campaign map: nodejs/nodejs.org #9394 siege, reserves shifted to TypeScript, workers-sdk, turborepo, TypeScript-Website, approaching vite-ts-monorepo-rfc fortress" width="800" />
 </picture>
 
 <br>
